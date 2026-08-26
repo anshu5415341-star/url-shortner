@@ -50,7 +50,7 @@ const shortenUrl = async (req, res) => {
 
     res.status(201).json({
       originalUrl: newUrl.originalUrl,
-      shortUrl: `http://localhost:3000/${newUrl.shortCode}`,
+      shortUrl: `${process.env.BaseURL}/${newUrl.shortCode}`,
     });
   } catch (error) {
     next(error);
