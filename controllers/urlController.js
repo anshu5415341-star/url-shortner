@@ -1,5 +1,5 @@
 // Controller decides WHAT TO DO.
-const Url = require("../models/Url");
+const Url = require("../models/url.js");
 const generateCode = require("../utils/generateCode.js");
 const isExpired = require("../utils/isExpired.js");
 
